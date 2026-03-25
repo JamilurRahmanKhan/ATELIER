@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ATELIER | Cart</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "on-primary-fixed-variant": "#474746",
+                "background": "#f9f9fb",
+                "on-error-container": "#93000a",
+                "primary-fixed-dim": "#c8c6c5",
+                "surface-container-highest": "#e2e2e4",
+                "surface": "#f9f9fb",
+                "on-secondary-fixed": "#001452",
+                "tertiary-fixed-dim": "#ffb4a1",
+                "tertiary-container": "#bf3003",
+                "surface-container-high": "#e8e8ea",
+                "outline": "#737688",
+                "surface-container-lowest": "#ffffff",
+                "on-secondary-container": "#dfe3ff",
+                "on-error": "#ffffff",
+                "on-tertiary-fixed-variant": "#891e00",
+                "surface-container": "#eeeef0",
+                "secondary-fixed-dim": "#b7c4ff",
+                "secondary-container": "#0052fe",
+                "primary-fixed": "#e5e2e1",
+                "outline-variant": "#c3c5d9",
+                "on-background": "#1a1c1d",
+                "tertiary": "#952200",
+                "on-secondary-fixed-variant": "#0038b6",
+                "inverse-on-surface": "#f0f0f2",
+                "error": "#ba1a1a",
+                "surface-dim": "#d9dadc",
+                "on-primary-fixed": "#1c1b1b",
+                "error-container": "#ffdad6",
+                "primary-container": "#676665",
+                "on-tertiary-container": "#ffddd5",
+                "tertiary-fixed": "#ffdbd2",
+                "surface-tint": "#5f5e5e",
+                "secondary": "#003ec6",
+                "surface-container-low": "#f3f3f5",
+                "surface-bright": "#f9f9fb",
+                "secondary-fixed": "#dde1ff",
+                "inverse-primary": "#c8c6c5",
+                "on-secondary": "#ffffff",
+                "on-primary-container": "#e7e4e3",
+                "on-surface": "#1a1c1d",
+                "inverse-surface": "#2f3132",
+                "on-tertiary-fixed": "#3c0800",
+                "surface-variant": "#e2e2e4",
+                "on-tertiary": "#ffffff",
+                "on-surface-variant": "#434656",
+                "primary": "#4f4e4e",
+                "on-primary": "#ffffff"
+              },
+              fontFamily: {
+                "headline": ["Manrope"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9fb;
+            color: #1a1c1d;
+        }
+    </style>
+<link href="assets/site.css" rel="stylesheet"/><script defer="" src="assets/app.js"></script></head>
+<body class="font-body selection:bg-secondary/10 site-body"><div class="site-shell" data-page="shopping_cart">
+<header class="site-header fixed top-0 inset-x-0 z-[100] bg-white/90 backdrop-blur-xl border-b border-slate-200/80 shadow-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="h-20 flex items-center justify-between gap-4">
+<a aria-label="Atelier home" class="flex items-center gap-3 shrink-0" href="index.html">
+<span class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-900 text-white text-sm font-extrabold tracking-[0.25em]">A</span>
+<div>
+<p class="text-[11px] uppercase tracking-[0.35em] text-slate-500 font-semibold">Demo Store</p>
+<p class="text-xl font-extrabold tracking-tight text-slate-900">ATELIER</p>
+</div>
+</a>
+<nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+<a class="nav-link" href="index.html">Home</a>
+<a class="nav-link" href="shop.html">Shop</a>
+<a class="nav-link" href="category-home-essentials.html">Home Essentials</a>
+<a class="nav-link" href="deals.html">Deals</a>
+<a class="nav-link" href="about.html">About</a>
+<a class="nav-link" href="contact.html">Contact</a>
+</nav>
+<div class="hidden sm:flex items-center gap-3">
+<a class="rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition" href="shop.html">Browse</a>
+<a class="relative rounded-full bg-slate-900 text-white px-4 py-2 text-sm font-semibold hover:bg-slate-800 transition" href="cart.html">Cart <span class="ml-1 inline-flex min-w-5 h-5 items-center justify-center rounded-full bg-white text-slate-900 text-xs px-1" data-cart-count="">0</span></a>
+</div>
+<button aria-controls="mobile-menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center rounded-2xl border border-slate-200 p-3 text-slate-700" data-menu-toggle="" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<div class="mobile-menu lg:hidden border-t border-slate-200 bg-white hidden" id="mobile-menu">
+<nav class="max-w-7xl mx-auto px-4 sm:px-6 py-4 grid gap-2 text-sm font-semibold text-slate-700">
+<a class="mobile-nav-link" href="index.html">Home</a>
+<a class="mobile-nav-link" href="shop.html">Shop</a>
+<a class="mobile-nav-link" href="category-home-essentials.html">Home Essentials</a>
+<a class="mobile-nav-link" href="deals.html">Deals</a>
+<a class="mobile-nav-link" href="about.html">About</a>
+<a class="mobile-nav-link" href="contact.html">Contact</a>
+<a class="mobile-nav-link" href="cart.html">Cart</a>
+<a class="mobile-nav-link" href="checkout.html">Checkout</a>
+</nav>
+</div>
+</header>
+<main class="max-w-[1440px] mx-auto px-6 md:px-12 py-12 md:py-20">
+<!-- Title Section -->
+<header class="mb-12">
+<span class="font-label text-xs uppercase tracking-[0.2em] text-secondary font-bold mb-3 block">Your Curation</span>
+<h1 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface">Your Shopping Bag</h1>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Cart Items Column -->
+<div class="lg:col-span-8 space-y-12">
+<!-- Product List -->
+<div class="space-y-1">
+<!-- Item 1 -->
+<div class="group flex flex-col md:flex-row items-start gap-8 p-6 bg-surface-container-lowest rounded-xl transition-all duration-300 hover:shadow-sm">
+<div class="w-full md:w-40 aspect-[3/4] overflow-hidden rounded-lg bg-surface-container-low">
+<img alt="Charcoal Wool Overcoat" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Premium charcoal grey wool overcoat hanging against a minimal white studio background, soft natural lighting, editorial fashion style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2dQ7_GpyvmatnDsgpfZqQMyzc9hHNSP5S36lcIbPgisbOnW3N-h6yhWn_63-gE3kjrABYxxS8AibX9Fq8pj2FXvN3IoCCynXVxeJsXyAkIvoDM8CMVO5hOsk64Y137PtCSfyFh7Ii3oW6kktYwoAgPRgwUza5wsMj1FgBTEmGJW5EzFzUtbEyd4h_9HImfA86j2KlvKe9WA12KLePWPWXcWnSDnpGz_8zlFXJQO-Jce3qHkEWGt4a84_ByVKo1AWvcygfV2BtdA"/>
+</div>
+<div class="flex-1 flex flex-col justify-between h-full py-2">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl font-bold text-on-surface">Signature Wool Overcoat</h3>
+<div class="mt-2 space-y-1">
+<p class="text-sm text-outline font-medium">Color: <span class="text-on-surface">Charcoal</span></p>
+<p class="text-sm text-outline font-medium">Size: <span class="text-on-surface">Large</span></p>
+</div>
+</div>
+<p class="font-headline text-lg font-bold text-on-surface">$425.00</p>
+</div>
+<div class="flex items-center justify-between mt-8">
+<div class="flex items-center bg-surface-container-low rounded-full px-2 py-1">
+<button class="w-8 h-8 flex items-center justify-center hover:bg-surface-container-highest rounded-full transition-colors">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="px-4 font-bold text-sm">1</span>
+<button class="w-8 h-8 flex items-center justify-center hover:bg-surface-container-highest rounded-full transition-colors">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+<button class="flex items-center gap-2 text-outline hover:text-tertiary transition-colors group/remove">
+<span class="material-symbols-outlined text-xl">delete</span>
+<span class="text-xs font-bold uppercase tracking-widest">Remove</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group flex flex-col md:flex-row items-start gap-8 p-6 bg-surface-container-lowest rounded-xl transition-all duration-300 hover:shadow-sm">
+<div class="w-full md:w-40 aspect-[3/4] overflow-hidden rounded-lg bg-surface-container-low">
+<img alt="Organic Cotton Tee" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Minimalist high-quality white organic cotton t-shirt folded neatly on a textured light grey surface, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPGpLMxZBiJmVco-CK3QcauadcMQtUmlyI9tfYt99p0UQo3dM9f4a-dTPYOs1VlQ9iQuap9CsA8NtONsE3zzr6YxLOFeM9LhgWwl8lnvv1eT-h05mVITB1D_soCqk6Qs0py-KdFAu3mAuDp_EnM7yuuE2MEQZGO8x0ILb_6SijIWFMDNrvFSuyk_6tmkcBnEOfKeGjTZRG1FbLlH_HcRSqUZGPCT79bIxsbr2WPdRqvpyV4lPiEdLDItVpUwGni9DYvOqRx60k_A"/>
+</div>
+<div class="flex-1 flex flex-col justify-between h-full py-2">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl font-bold text-on-surface">Essential Organic Tee</h3>
+<div class="mt-2 space-y-1">
+<p class="text-sm text-outline font-medium">Color: <span class="text-on-surface">Optic White</span></p>
+<p class="text-sm text-outline font-medium">Size: <span class="text-on-surface">Medium</span></p>
+</div>
+</div>
+<p class="font-headline text-lg font-bold text-on-surface">$65.00</p>
+</div>
+<div class="flex items-center justify-between mt-8">
+<div class="flex items-center bg-surface-container-low rounded-full px-2 py-1">
+<button class="w-8 h-8 flex items-center justify-center hover:bg-surface-container-highest rounded-full transition-colors">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="px-4 font-bold text-sm">2</span>
+<button class="w-8 h-8 flex items-center justify-center hover:bg-surface-container-highest rounded-full transition-colors">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+<button class="flex items-center gap-2 text-outline hover:text-tertiary transition-colors group/remove">
+<span class="material-symbols-outlined text-xl">delete</span>
+<span class="text-xs font-bold uppercase tracking-widest">Remove</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Promo Code -->
+<div class="p-8 bg-surface-container-low rounded-2xl">
+<h4 class="font-headline text-sm font-bold uppercase tracking-widest text-outline mb-4">Promo Code</h4>
+<div class="flex gap-4">
+<input class="flex-1 bg-surface-container-lowest border-none rounded-lg px-6 py-4 text-sm focus:ring-2 focus:ring-secondary/20 placeholder:text-outline/50 transition-all" placeholder="Enter code" type="text"/>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-bold text-sm uppercase tracking-widest hover:bg-primary-container transition-all">Apply</button>
+</div>
+</div>
+<!-- Trust Signals -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 py-8 border-t border-outline-variant/20">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary/5 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+<div>
+<p class="text-xs font-bold uppercase tracking-widest">Secure Payment</p>
+<p class="text-xs text-outline">PCI-DSS Compliant</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary/5 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">package_2</span>
+</div>
+<div>
+<p class="text-xs font-bold uppercase tracking-widest">30-Day Returns</p>
+<p class="text-xs text-outline">Easy home collection</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary/5 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+<div>
+<p class="text-xs font-bold uppercase tracking-widest">Carbon Neutral</p>
+<p class="text-xs text-outline">Verified offsets</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Summary Card Column -->
+<div class="lg:col-span-4 sticky top-32">
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-[0_32px_64px_rgba(26,28,29,0.06)]">
+<h2 class="font-headline text-2xl font-bold mb-8">Order Summary</h2>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between text-sm">
+<span class="text-outline">Subtotal</span>
+<span class="font-bold">$555.00</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-outline">Estimated Shipping</span>
+<span class="font-bold text-secondary">FREE</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-outline">Tax</span>
+<span class="font-bold">$44.40</span>
+</div>
+<div class="pt-4 border-t border-outline-variant/10 flex justify-between items-end">
+<span class="font-headline text-lg font-bold">Total</span>
+<div class="text-right">
+<span class="block text-xs text-outline mb-1">USD</span>
+<span class="font-headline text-3xl font-black text-secondary tracking-tighter">$599.40</span>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<button class="w-full bg-secondary text-on-secondary py-5 rounded-xl font-bold uppercase tracking-[0.15em] text-sm hover:bg-secondary-container transition-all shadow-lg shadow-secondary/20 flex items-center justify-center gap-3">
+                            Proceed to Checkout
+                            <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+<a class="block w-full text-center text-outline hover:text-on-surface py-2 font-bold text-xs uppercase tracking-widest transition-colors underline underline-offset-8 decoration-outline-variant/30" href="shop.html">
+                            Continue Shopping
+                        </a>
+</div>
+<div class="mt-8 pt-8 border-t border-outline-variant/10">
+<p class="text-[10px] text-center text-outline uppercase tracking-[0.2em] leading-relaxed">
+                            Shipping and taxes calculated at checkout.<br/>Prices include duties for international orders.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Recommendations -->
+<section class="mt-32">
+<div class="flex items-end justify-between mb-10">
+<div>
+<span class="font-label text-xs uppercase tracking-[0.2em] text-secondary font-bold mb-3 block">Complete The Look</span>
+<h2 class="font-headline text-3xl font-extrabold tracking-tight">You May Also Like</h2>
+</div>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-sm">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+<!-- Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low mb-4">
+<img alt="Leather Chelsea Boots" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Modern black leather chelsea boots on a minimalist pedestal, high-end fashion photography, soft shadows, clean aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQs4ngrOb3EBj889cA-FLKea1J8rYCk5OfizenrxxBSQDLUKKXzljfiNakha5iyFBXbVFdW2wWwHuRdjeuNGzIe3pVwAV5H_iUaTtsHNZQKrKWFjusLdVQ_byxBPmNEcQrrq49uDjNwjNLVNlM1nwfm0K_-gglDJWmG21gkmOzhOPVPxMnTFCAg8qNeVnu9YMaeY2MEJLAskcnitmSKA1zeDRt29SFHSNqjaZJBZUXfQ3hnyUt92Ujx-dK_pVKaZfGjFapy9dllQ"/>
+<button class="absolute bottom-4 right-4 w-10 h-10 rounded-full bg-white/90 backdrop-blur shadow-sm flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-on-surface text-lg">add</span>
+</button>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-outline mb-1">Footwear</p>
+<h4 class="font-headline font-bold text-on-surface group-hover:text-secondary transition-colors">Chelsea Boot II</h4>
+<p class="text-sm font-medium text-outline mt-1">$210.00</p>
+</div>
+<!-- Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low mb-4">
+<img alt="Silk Scarf" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Draped grey silk scarf with subtle pattern against a pale blue background, airy lighting, elegant texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGGPy4ruYeutrDStnMRpfM6fYmIeOfuJo5q1B_Km4mb1oW5HlgUcY1pN5lWPyxqSywAxJQjzrbi30HCfhOKwfxyGCrPLdRDOfd1KqIDL7Jd3Mmw0NiYrclE9cTlyaScLPUq_FtPXK09hGLOrEZhGDlysxE5Qwlij1J_b0ioq2hbABnqQckKv7y13JzS_8l7x_n4dW8Gsn83pAnEPHilfyndILT5zn9ZIC1JK2Fm22Zo3mpc7KYxz_D3bHYr0UVkpihyrmzG8smPg"/>
+<button class="absolute bottom-4 right-4 w-10 h-10 rounded-full bg-white/90 backdrop-blur shadow-sm flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-on-surface text-lg">add</span>
+</button>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-outline mb-1">Accessories</p>
+<h4 class="font-headline font-bold text-on-surface group-hover:text-secondary transition-colors">Silk Minimal Scarf</h4>
+<p class="text-sm font-medium text-outline mt-1">$85.00</p>
+</div>
+<!-- Card 3 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low mb-4">
+<img alt="Tailored Trousers" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Close-up detail of high-quality tailored wool trousers in navy, focusing on the texture and pleat, minimalist studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXy2mQF2ej3-vcUOz3KvyUDIRyybjn28edlmK5rMsmy1QsOZ5IVietecEi5u85SajZKbCO7fALP1xu31LO7IpMOgf-m7yq5yZyOs4X0JYmTddL4a-hN8y99dCL-gu5CaZM4yyhLEUrY5tkUuw6heXQHE3ZnHGDVkBlcNF2_ueQipVhRkIlfHcJ6LLBfsEOAJMbMrptOx4OQi124DGaJPMGM8HbM-13mIwMM3az_y8mfIwmC1DkTOOCv6-ux0dVl79H_IbvXRbRgw"/>
+<button class="absolute bottom-4 right-4 w-10 h-10 rounded-full bg-white/90 backdrop-blur shadow-sm flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-on-surface text-lg">add</span>
+</button>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-outline mb-1">Apparel</p>
+<h4 class="font-headline font-bold text-on-surface group-hover:text-secondary transition-colors">City Tailored Trouser</h4>
+<p class="text-sm font-medium text-outline mt-1">$165.00</p>
+</div>
+<!-- Card 4 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low mb-4">
+<img alt="Minimalist Watch" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Top view of a minimalist silver wrist watch with a black leather strap on a white surface, elegant and precise aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAN6S25cJsAY5k9uZ4LOByNQf2U8z8X1t5ye8D_eIFwK2dU33sMflTS_E9qGOT_qqZ-wOvaZWOviGkonuE0Jvnyx6QCWre_rWdl3k6B3VT0qnkQ2I1n1UDBozogVgX924zfJRCX3ez-Q1zOHuZpl0Q5KAqNABg02IF1pXGCVrJdOo6Z6KtJ4NrduH2F5Ic33A_RI8Bj4cMjhalGiBFlYisPDA6-sMd_ePm2-nMRJzLuZEMfHcl_MZO-Iy-Yv49EyqG2q9NBpvBb7Q"/>
+<button class="absolute bottom-4 right-4 w-10 h-10 rounded-full bg-white/90 backdrop-blur shadow-sm flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-on-surface text-lg">add</span>
+</button>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-outline mb-1">Object</p>
+<h4 class="font-headline font-bold text-on-surface group-hover:text-secondary transition-colors">The Series 01 Watch</h4>
+<p class="text-sm font-medium text-outline mt-1">$320.00</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer mt-20 bg-slate-950 text-slate-300">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+<div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+<div>
+<p class="text-xs uppercase tracking-[0.35em] text-slate-500 font-semibold mb-3">Demo Store</p>
+<h3 class="text-2xl font-extrabold tracking-tight text-white">ATELIER</h3>
+<p class="mt-4 text-sm leading-7 text-slate-400 max-w-xs">A stitched demo storefront with unified navigation, footer, responsive layout, and connected page flow.</p>
+</div>
+<div>
+<h4 class="text-sm font-bold uppercase tracking-[0.25em] text-white mb-4">Shop</h4>
+<div class="grid gap-3 text-sm">
+<a class="footer-link" href="shop.html">All Products</a>
+<a class="footer-link" href="category-home-essentials.html">Home Essentials</a>
+<a class="footer-link" href="deals.html">Deals &amp; Offers</a>
+<a class="footer-link" href="product-midnight-chronograph.html">Featured Product</a>
+</div>
+</div>
+<div>
+<h4 class="text-sm font-bold uppercase tracking-[0.25em] text-white mb-4">Support</h4>
+<div class="grid gap-3 text-sm">
+<a class="footer-link" href="contact.html">Contact Support</a>
+<a class="footer-link" href="cart.html">Shopping Cart</a>
+<a class="footer-link" href="checkout.html">Checkout</a>
+<a class="footer-link" href="order-success.html">Order Tracking</a>
+</div>
+</div>
+<div>
+<h4 class="text-sm font-bold uppercase tracking-[0.25em] text-white mb-4">About</h4>
+<div class="grid gap-3 text-sm">
+<a class="footer-link" href="about.html">Our Story</a>
+<a class="footer-link" href="index.html#newsletter">Newsletter</a>
+<a class="footer-link" href="index.html#best-sellers">Best Sellers</a>
+</div>
+</div>
+</div>
+<div class="mt-10 pt-6 border-t border-slate-800 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-500">
+<p>© 2026 ATELIER Demo. Built for front-end showcase purposes.</p>
+<p>Responsive across desktop, tablet, and mobile.</p>
+</div>
+</div>
+</footer>
+</div></body></html>

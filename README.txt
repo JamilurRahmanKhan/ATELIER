@@ -1,0 +1,1 @@
+Open index.html to view the unified ATELIER demo storefront. Shared assets are in /assets. The project is static HTML/CSS/JS and uses the original Tailwind CDN references from each page.

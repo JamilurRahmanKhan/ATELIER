@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "secondary-fixed": "#dde1ff",
+            "on-tertiary-container": "#ffddd5",
+            "on-tertiary": "#ffffff",
+            "surface-variant": "#e2e2e4",
+            "surface-container-low": "#f3f3f5",
+            "tertiary-fixed": "#ffdbd2",
+            "tertiary-fixed-dim": "#ffb4a1",
+            "tertiary-container": "#bf3003",
+            "surface-bright": "#f9f9fb",
+            "on-primary-fixed": "#1c1b1b",
+            "on-primary": "#ffffff",
+            "error": "#ba1a1a",
+            "inverse-surface": "#2f3132",
+            "surface-tint": "#5f5e5e",
+            "surface-dim": "#d9dadc",
+            "outline-variant": "#c3c5d9",
+            "on-secondary-fixed": "#001452",
+            "on-secondary": "#ffffff",
+            "primary-container": "#676665",
+            "on-surface": "#1a1c1d",
+            "on-tertiary-fixed": "#3c0800",
+            "on-secondary-container": "#dfe3ff",
+            "secondary": "#003ec6",
+            "surface-container-high": "#e8e8ea",
+            "on-secondary-fixed-variant": "#0038b6",
+            "on-surface-variant": "#434656",
+            "on-background": "#1a1c1d",
+            "secondary-container": "#0052fe",
+            "inverse-on-surface": "#f0f0f2",
+            "on-primary-container": "#e7e4e3",
+            "outline": "#737688",
+            "on-tertiary-fixed-variant": "#891e00",
+            "on-error": "#ffffff",
+            "primary-fixed": "#e5e2e1",
+            "inverse-primary": "#c8c6c5",
+            "on-error-container": "#93000a",
+            "error-container": "#ffdad6",
+            "secondary-fixed-dim": "#b7c4ff",
+            "on-primary-fixed-variant": "#474746",
+            "tertiary": "#952200",
+            "surface-container-highest": "#e2e2e4",
+            "primary": "#4f4e4e",
+            "background": "#f9f9fb",
+            "primary-fixed-dim": "#c8c6c5",
+            "surface-container-lowest": "#ffffff",
+            "surface": "#f9f9fb",
+            "surface-container": "#eeeef0"
+          },
+          fontFamily: {
+            "headline": ["Manrope"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+  </style>
+<link href="assets/site.css" rel="stylesheet"/><script defer="" src="assets/app.js"></script></head>
+<body class="bg-surface text-on-surface antialiased site-body"><div class="site-shell" data-page="checkout_page">
+<header class="site-header fixed top-0 inset-x-0 z-[100] bg-white/90 backdrop-blur-xl border-b border-slate-200/80 shadow-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="h-20 flex items-center justify-between gap-4">
+<a aria-label="Atelier home" class="flex items-center gap-3 shrink-0" href="index.html">
+<span class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-900 text-white text-sm font-extrabold tracking-[0.25em]">A</span>
+<div>
+<p class="text-[11px] uppercase tracking-[0.35em] text-slate-500 font-semibold">Demo Store</p>
+<p class="text-xl font-extrabold tracking-tight text-slate-900">ATELIER</p>
+</div>
+</a>
+<nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+<a class="nav-link" href="index.html">Home</a>
+<a class="nav-link" href="shop.html">Shop</a>
+<a class="nav-link" href="category-home-essentials.html">Home Essentials</a>
+<a class="nav-link" href="deals.html">Deals</a>
+<a class="nav-link" href="about.html">About</a>
+<a class="nav-link" href="contact.html">Contact</a>
+</nav>
+<div class="hidden sm:flex items-center gap-3">
+<a class="rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition" href="shop.html">Browse</a>
+<a class="relative rounded-full bg-slate-900 text-white px-4 py-2 text-sm font-semibold hover:bg-slate-800 transition" href="cart.html">Cart <span class="ml-1 inline-flex min-w-5 h-5 items-center justify-center rounded-full bg-white text-slate-900 text-xs px-1" data-cart-count="">0</span></a>
+</div>
+<button aria-controls="mobile-menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center rounded-2xl border border-slate-200 p-3 text-slate-700" data-menu-toggle="" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<div class="mobile-menu lg:hidden border-t border-slate-200 bg-white hidden" id="mobile-menu">
+<nav class="max-w-7xl mx-auto px-4 sm:px-6 py-4 grid gap-2 text-sm font-semibold text-slate-700">
+<a class="mobile-nav-link" href="index.html">Home</a>
+<a class="mobile-nav-link" href="shop.html">Shop</a>
+<a class="mobile-nav-link" href="category-home-essentials.html">Home Essentials</a>
+<a class="mobile-nav-link" href="deals.html">Deals</a>
+<a class="mobile-nav-link" href="about.html">About</a>
+<a class="mobile-nav-link" href="contact.html">Contact</a>
+<a class="mobile-nav-link" href="cart.html">Cart</a>
+<a class="mobile-nav-link" href="checkout.html">Checkout</a>
+</nav>
+</div>
+</header>
+<main class="pt-24 pb-20 px-6 max-w-7xl mx-auto">
+<!-- Progress Indicator -->
+<div class="flex justify-center mb-12">
+<div class="flex items-center space-x-4 md:space-x-12">
+<div class="flex items-center space-x-2 text-secondary font-semibold">
+<span class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center text-xs">1</span>
+<span class="text-sm">Cart</span>
+</div>
+<div class="w-8 md:w-16 h-px bg-surface-variant"></div>
+<div class="flex items-center space-x-2 text-on-surface font-semibold">
+<span class="w-8 h-8 rounded-full bg-on-surface text-surface flex items-center justify-center text-xs">2</span>
+<span class="text-sm">Shipping</span>
+</div>
+<div class="w-8 md:w-16 h-px bg-surface-variant"></div>
+<div class="flex items-center space-x-2 text-outline">
+<span class="w-8 h-8 rounded-full border border-outline flex items-center justify-center text-xs">3</span>
+<span class="text-sm">Payment</span>
+</div>
+<div class="w-8 md:w-16 h-px bg-surface-variant"></div>
+<div class="flex items-center space-x-2 text-outline">
+<span class="w-8 h-8 rounded-full border border-outline flex items-center justify-center text-xs">4</span>
+<span class="text-sm">Review</span>
+</div>
+</div>
+</div>
+<!-- Two-Column Checkout Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Column: Forms -->
+<div class="lg:col-span-7 space-y-10">
+<!-- Section: Shipping Information -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h2 class="text-2xl font-bold tracking-tight">Shipping Information</h2>
+<span class="text-xs font-label uppercase tracking-widest text-outline">Secure Checkout</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="col-span-2">
+<label class="block text-xs font-semibold mb-2 text-on-surface-variant">Full Name</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/15 rounded-xl px-4 py-3 focus:ring-secondary/50 focus:border-secondary transition-all outline-none" placeholder="Johnathan Doe" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold mb-2 text-on-surface-variant">Email Address</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/15 rounded-xl px-4 py-3 focus:ring-secondary/50 focus:border-secondary transition-all outline-none" placeholder="john@atelier.com" type="email"/>
+</div>
+<div>
+<label class="block text-xs font-semibold mb-2 text-on-surface-variant">Phone Number</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/15 rounded-xl px-4 py-3 focus:ring-secondary/50 focus:border-secondary transition-all outline-none" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+<div class="col-span-2">
+<label class="block text-xs font-semibold mb-2 text-on-surface-variant">Street Address</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/15 rounded-xl px-4 py-3 focus:ring-secondary/50 focus:border-secondary transition-all outline-none" placeholder="123 Artisan Way, Studio 4" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold mb-2 text-on-surface-variant">City</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/15 rounded-xl px-4 py-3 focus:ring-secondary/50 focus:border-secondary transition-all outline-none" placeholder="New York" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-xs font-semibold mb-2 text-on-surface-variant">Zip Code</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/15 rounded-xl px-4 py-3 focus:ring-secondary/50 focus:border-secondary transition-all outline-none" placeholder="10001" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold mb-2 text-on-surface-variant">Country</label>
+<select class="w-full bg-surface-container-lowest border-outline-variant/15 rounded-xl px-4 py-3 focus:ring-secondary/50 focus:border-secondary transition-all outline-none">
+<option>United States</option>
+<option>United Kingdom</option>
+<option>France</option>
+</select>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Delivery Method -->
+<section class="space-y-6">
+<h2 class="text-2xl font-bold tracking-tight">Delivery Method</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<button class="relative p-5 text-left bg-surface-container-lowest border-2 border-secondary rounded-xl ring-4 ring-secondary/5 group transition-all">
+<span class="block font-bold text-on-surface">Standard</span>
+<span class="block text-xs text-outline mb-4">3-5 Business Days</span>
+<span class="block font-semibold text-secondary">Free</span>
+<span class="absolute top-4 right-4 text-secondary material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</button>
+<button class="relative p-5 text-left bg-surface-container-low hover:bg-surface-container-highest border border-outline-variant/15 rounded-xl transition-all group">
+<span class="block font-bold text-on-surface">Express</span>
+<span class="block text-xs text-outline mb-4">1-2 Business Days</span>
+<span class="block font-semibold text-on-surface">$15.00</span>
+</button>
+<button class="relative p-5 text-left bg-surface-container-low hover:bg-surface-container-highest border border-outline-variant/15 rounded-xl transition-all group">
+<span class="block font-bold text-on-surface">Next Day</span>
+<span class="block text-xs text-outline mb-4">Guaranteed Tomorrow</span>
+<span class="block font-semibold text-on-surface">$25.00</span>
+</button>
+</div>
+</section>
+<!-- Section: Payment Method -->
+<section class="space-y-6">
+<h2 class="text-2xl font-bold tracking-tight">Payment Method</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-lowest border-2 border-secondary rounded-xl transition-all">
+<span class="material-symbols-outlined mb-2 text-secondary" data-icon="credit_card">credit_card</span>
+<span class="text-xs font-semibold">Card</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-low hover:bg-surface-container-highest border border-outline-variant/15 rounded-xl transition-all">
+<span class="material-symbols-outlined mb-2 text-outline" data-icon="payments">payments</span>
+<span class="text-xs font-semibold text-outline">Cash</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-low hover:bg-surface-container-highest border border-outline-variant/15 rounded-xl transition-all">
+<span class="material-symbols-outlined mb-2 text-outline" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="text-xs font-semibold text-outline">Wallet</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-low hover:bg-surface-container-highest border border-outline-variant/15 rounded-xl transition-all">
+<span class="material-symbols-outlined mb-2 text-outline" data-icon="account_balance">account_balance</span>
+<span class="text-xs font-semibold text-outline">Transfer</span>
+</button>
+</div>
+<div class="mt-6 p-6 bg-surface-container-lowest border border-outline-variant/15 rounded-xl space-y-4">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="col-span-2">
+<label class="block text-xs font-semibold mb-2 text-on-surface-variant">Card Number</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-none rounded-lg px-4 py-3 outline-none" placeholder="0000 0000 0000 0000" type="text"/>
+<div class="absolute right-4 top-1/2 -translate-y-1/2 flex space-x-2">
+<span class="material-symbols-outlined text-outline text-xl" data-icon="credit_card">credit_card</span>
+</div>
+</div>
+</div>
+<div>
+<label class="block text-xs font-semibold mb-2 text-on-surface-variant">Expiry Date</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg px-4 py-3 outline-none" placeholder="MM/YY" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold mb-2 text-on-surface-variant">CVV</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg px-4 py-3 outline-none" placeholder="123" type="text"/>
+</div>
+</div>
+<label class="flex items-center space-x-3 cursor-pointer group pt-2">
+<div class="relative w-5 h-5 flex items-center justify-center border-2 border-secondary rounded bg-secondary">
+<span class="material-symbols-outlined text-white text-xs" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<span class="text-sm font-medium text-on-surface">Billing address is the same as shipping</span>
+</label>
+</div>
+</section>
+</div>
+<!-- Right Column: Order Summary -->
+<aside class="lg:col-span-5 sticky top-24">
+<div class="bg-surface-container-lowest border border-outline-variant/15 rounded-2xl p-8 shadow-xl shadow-on-surface/5">
+<h3 class="text-xl font-bold mb-6">Order Summary</h3>
+<!-- Item List -->
+<div class="space-y-6 mb-8">
+<div class="flex items-start space-x-4">
+<div class="w-20 h-24 rounded-lg bg-surface-container-low overflow-hidden flex-shrink-0">
+<img alt="Premium leather sneakers" class="w-full h-full object-cover" data-alt="close-up of luxury white leather sneakers on a soft beige background with editorial lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-ffduTezbdr_bZKHj8BPaWf0ukw6epGTItUQCNJzgWVjqRm4-gK2ObMDMISRnUdJprOJLcP5_ZasNih_Lzc_Jb5mnXyDS_PsnEmxBJo2dcDJczN6IjR-LBt29SA0mqKYBWyjtOClRIJCEKHrPBLEbBqAbm1n-E4hNwzxHW0h93FIFC8Dp4TX8RsLQj0EGFzoVAX7_AM3_Y9IsRwBhC2_RqqYad1_CmHlZJclzBgxJogv7LjdcsxXisRdS1on7gfFWGTMLEg6AXQ"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between">
+<h4 class="font-bold text-on-surface">Atelier Classic Sneakers</h4>
+<span class="font-semibold">$245.00</span>
+</div>
+<p class="text-xs text-outline mt-1">Size: 42 • Color: Arctic White</p>
+<div class="flex items-center space-x-2 mt-2">
+<span class="text-xs bg-surface-container-low px-2 py-1 rounded">Qty: 1</span>
+</div>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-20 h-24 rounded-lg bg-surface-container-low overflow-hidden flex-shrink-0">
+<img alt="Minimalist tote bag" class="w-full h-full object-cover" data-alt="structured canvas and leather tote bag photographed in a sunlit minimalist studio with long shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp76hTqMtw4QPPG0r8fNrw1nWqIoHFKgXYuLATRvXidAu2VGKltu97JgOkltm2WYCL6887nYnv_zZHNF_hhjQX1hxTiZgAeYp8LRCDvGNQhUl8hfxTVbu5ysapeaEp8hjACaieNtrlE1sqSlHgwaVFCDPamYEoV3BbCPiK27a2l_Vwpf5y7RFUCp9zfoeFY9z1jVSnOCJE0UYtQywWFxbPpLr-aUFqif3AFOohIHsHr_fzY4-nfrEFquxOUK0y-vZRsXmZT4WtqA"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between">
+<h4 class="font-bold text-on-surface">Canvas Signature Tote</h4>
+<span class="font-semibold">$120.00</span>
+</div>
+<p class="text-xs text-outline mt-1">Size: Large • Color: Sandstone</p>
+<div class="flex items-center space-x-2 mt-2">
+<span class="text-xs bg-surface-container-low px-2 py-1 rounded">Qty: 1</span>
+</div>
+</div>
+</div>
+</div>
+<div class="h-px bg-surface-variant/50 mb-6"></div>
+<!-- Totals -->
+<div class="space-y-3 mb-8">
+<div class="flex justify-between text-sm text-on-surface-variant">
+<span>Subtotal</span>
+<span>$365.00</span>
+</div>
+<div class="flex justify-between text-sm text-on-surface-variant">
+<span>Shipping</span>
+<span class="text-secondary font-medium">Calculated next</span>
+</div>
+<div class="flex justify-between text-sm text-tertiary">
+<span>Discount (WELCOME10)</span>
+<span>-$36.50</span>
+</div>
+<div class="pt-4 flex justify-between items-end">
+<div>
+<span class="block text-xs font-label uppercase tracking-widest text-outline">Estimated Total</span>
+<span class="text-3xl font-extrabold text-on-surface">$328.50</span>
+</div>
+<span class="text-xs text-outline mb-1">USD</span>
+</div>
+</div>
+<!-- CTA -->
+<button class="w-full bg-secondary hover:bg-secondary-container text-on-secondary py-5 rounded-xl font-bold tracking-tight text-lg shadow-lg shadow-secondary/20 active:scale-95 transition-all mb-8">
+            Place Order
+          </button>
+<!-- Trust Badges -->
+<div class="grid grid-cols-3 gap-2">
+<div class="flex flex-col items-center text-center p-2">
+<span class="material-symbols-outlined text-outline text-xl mb-1" data-icon="lock">lock</span>
+<span class="text-[10px] leading-tight font-medium text-outline">Secure Payment</span>
+</div>
+<div class="flex flex-col items-center text-center p-2 border-x border-outline-variant/15">
+<span class="material-symbols-outlined text-outline text-xl mb-1" data-icon="verified_user">verified_user</span>
+<span class="text-[10px] leading-tight font-medium text-outline">Guaranteed</span>
+</div>
+<div class="flex flex-col items-center text-center p-2">
+<span class="material-symbols-outlined text-outline text-xl mb-1" data-icon="support_agent">support_agent</span>
+<span class="text-[10px] leading-tight font-medium text-outline">24/7 Support</span>
+</div>
+</div>
+</div>
+<!-- Help Link -->
+<p class="mt-6 text-center text-sm text-outline">
+          Need help with your order? <a class="text-secondary font-semibold hover:underline" href="contact.html">Chat with an expert</a>
+</p>
+</aside>
+</div>
+</main>
+<footer class="site-footer mt-20 bg-slate-950 text-slate-300">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+<div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+<div>
+<p class="text-xs uppercase tracking-[0.35em] text-slate-500 font-semibold mb-3">Demo Store</p>
+<h3 class="text-2xl font-extrabold tracking-tight text-white">ATELIER</h3>
+<p class="mt-4 text-sm leading-7 text-slate-400 max-w-xs">A stitched demo storefront with unified navigation, footer, responsive layout, and connected page flow.</p>
+</div>
+<div>
+<h4 class="text-sm font-bold uppercase tracking-[0.25em] text-white mb-4">Shop</h4>
+<div class="grid gap-3 text-sm">
+<a class="footer-link" href="shop.html">All Products</a>
+<a class="footer-link" href="category-home-essentials.html">Home Essentials</a>
+<a class="footer-link" href="deals.html">Deals &amp; Offers</a>
+<a class="footer-link" href="product-midnight-chronograph.html">Featured Product</a>
+</div>
+</div>
+<div>
+<h4 class="text-sm font-bold uppercase tracking-[0.25em] text-white mb-4">Support</h4>
+<div class="grid gap-3 text-sm">
+<a class="footer-link" href="contact.html">Contact Support</a>
+<a class="footer-link" href="cart.html">Shopping Cart</a>
+<a class="footer-link" href="checkout.html">Checkout</a>
+<a class="footer-link" href="order-success.html">Order Tracking</a>
+</div>
+</div>
+<div>
+<h4 class="text-sm font-bold uppercase tracking-[0.25em] text-white mb-4">About</h4>
+<div class="grid gap-3 text-sm">
+<a class="footer-link" href="about.html">Our Story</a>
+<a class="footer-link" href="index.html#newsletter">Newsletter</a>
+<a class="footer-link" href="index.html#best-sellers">Best Sellers</a>
+</div>
+</div>
+</div>
+<div class="mt-10 pt-6 border-t border-slate-800 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-500">
+<p>© 2026 ATELIER Demo. Built for front-end showcase purposes.</p>
+<p>Responsive across desktop, tablet, and mobile.</p>
+</div>
+</div>
+</footer>
+</div></body></html>

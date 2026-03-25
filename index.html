@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ATELIER | Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline": "#737688",
+              "on-primary-fixed-variant": "#474746",
+              "on-surface-variant": "#434656",
+              "secondary-fixed": "#dde1ff",
+              "tertiary-fixed-dim": "#ffb4a1",
+              "secondary-fixed-dim": "#b7c4ff",
+              "primary-fixed-dim": "#c8c6c5",
+              "on-error-container": "#93000a",
+              "surface-container-low": "#f3f3f5",
+              "on-primary-fixed": "#1c1b1b",
+              "on-secondary-fixed-variant": "#0038b6",
+              "tertiary-fixed": "#ffdbd2",
+              "surface-variant": "#e2e2e4",
+              "tertiary": "#952200",
+              "on-tertiary-fixed-variant": "#891e00",
+              "primary-fixed": "#e5e2e1",
+              "surface-container-high": "#e8e8ea",
+              "on-secondary-fixed": "#001452",
+              "inverse-primary": "#c8c6c5",
+              "on-error": "#ffffff",
+              "background": "#f9f9fb",
+              "error-container": "#ffdad6",
+              "primary": "#4f4e4e",
+              "surface-container": "#eeeef0",
+              "on-primary-container": "#e7e4e3",
+              "primary-container": "#676665",
+              "inverse-surface": "#2f3132",
+              "tertiary-container": "#bf3003",
+              "on-primary": "#ffffff",
+              "secondary-container": "#0052fe",
+              "error": "#ba1a1a",
+              "surface": "#f9f9fb",
+              "secondary": "#003ec6",
+              "on-secondary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "inverse-on-surface": "#f0f0f2",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-container": "#ffddd5",
+              "outline-variant": "#c3c5d9",
+              "on-tertiary-fixed": "#3c0800",
+              "surface-bright": "#f9f9fb",
+              "surface-container-highest": "#e2e2e4",
+              "on-background": "#1a1c1d",
+              "on-secondary-container": "#dfe3ff",
+              "surface-tint": "#5f5e5e",
+              "surface-dim": "#d9dadc",
+              "on-surface": "#1a1c1d"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+<link href="assets/site.css" rel="stylesheet"/><script defer="" src="assets/app.js"></script></head>
+<body class="bg-surface font-body text-on-surface site-body"><div class="site-shell" data-page="e_commerce_home_page">
+<header class="site-header fixed top-0 inset-x-0 z-[100] bg-white/90 backdrop-blur-xl border-b border-slate-200/80 shadow-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="h-20 flex items-center justify-between gap-4">
+<a aria-label="Atelier home" class="flex items-center gap-3 shrink-0" href="index.html">
+<span class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-900 text-white text-sm font-extrabold tracking-[0.25em]">A</span>
+<div>
+<p class="text-[11px] uppercase tracking-[0.35em] text-slate-500 font-semibold">Demo Store</p>
+<p class="text-xl font-extrabold tracking-tight text-slate-900">ATELIER</p>
+</div>
+</a>
+<nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+<a class="nav-link" href="index.html">Home</a>
+<a class="nav-link" href="shop.html">Shop</a>
+<a class="nav-link" href="category-home-essentials.html">Home Essentials</a>
+<a class="nav-link" href="deals.html">Deals</a>
+<a class="nav-link" href="about.html">About</a>
+<a class="nav-link" href="contact.html">Contact</a>
+</nav>
+<div class="hidden sm:flex items-center gap-3">
+<a class="rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition" href="shop.html">Browse</a>
+<a class="relative rounded-full bg-slate-900 text-white px-4 py-2 text-sm font-semibold hover:bg-slate-800 transition" href="cart.html">Cart <span class="ml-1 inline-flex min-w-5 h-5 items-center justify-center rounded-full bg-white text-slate-900 text-xs px-1" data-cart-count="">0</span></a>
+</div>
+<button aria-controls="mobile-menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center rounded-2xl border border-slate-200 p-3 text-slate-700" data-menu-toggle="" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<div class="mobile-menu lg:hidden border-t border-slate-200 bg-white hidden" id="mobile-menu">
+<nav class="max-w-7xl mx-auto px-4 sm:px-6 py-4 grid gap-2 text-sm font-semibold text-slate-700">
+<a class="mobile-nav-link" href="index.html">Home</a>
+<a class="mobile-nav-link" href="shop.html">Shop</a>
+<a class="mobile-nav-link" href="category-home-essentials.html">Home Essentials</a>
+<a class="mobile-nav-link" href="deals.html">Deals</a>
+<a class="mobile-nav-link" href="about.html">About</a>
+<a class="mobile-nav-link" href="contact.html">Contact</a>
+<a class="mobile-nav-link" href="cart.html">Cart</a>
+<a class="mobile-nav-link" href="checkout.html">Checkout</a>
+</nav>
+</div>
+</header>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="px-8 max-w-7xl mx-auto mb-20">
+<div class="relative rounded-3xl overflow-hidden bg-surface-container-low min-h-[600px] flex items-center">
+<div class="absolute inset-0 z-0">
+<img alt="Minimalist Watch" class="w-full h-full object-cover" data-alt="high-end minimalist silver watch lying on a clean white linen surface with soft morning sunlight casting gentle shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB80Fp7dU7G8-Xpc0Qe7yBNGDzpMq0GmscI45FlNVGI0SgGVWaWP_8SOb_mTkXvz7ONU-_SObRFb5nZdil_8h2txIRTbzihiaSX_Spz2Cu3ncKhFozLcUXyhaKOijX6wkj4z6d1dmPTbYYDH2ZfljWZygS2edSVEv30r2alExwGG3cmi8Xqq1Z4wa7K_7DlHO-_tX3Jo25E9jdmzyr4RMb71Dl7GPQ21legoJTsJFcCNExIX7bTF2bgPxvhwLJzO-O5MrF96y6Jnw"/>
+<div class="absolute inset-0 hero-overlay-better"></div>
+</div>
+<div class="relative z-10 px-12 md:px-20 max-w-2xl hero-panel-better">
+<span class="text-secondary font-label font-bold text-xs uppercase tracking-[0.2em] mb-4 block">Summer 2024 Collection</span>
+<h1 class="text-6xl md:text-7xl font-headline font-extrabold text-on-surface tracking-tight leading-tight mb-6">
+                        Shop Smart,<br/>Live Better
+                    </h1>
+<p class="text-lg text-outline leading-relaxed mb-10 max-w-md">
+                        Discover curated essentials for your everyday life. Minimalist design meets maximum functionality.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-xl font-semibold shadow-lg shadow-secondary/20 hover:bg-secondary-container transition-all scale-95 active:opacity-80">
+                            Shop Now
+                        </button>
+<button class="bg-surface-container-lowest text-on-surface px-8 py-4 rounded-xl font-semibold hover:bg-surface-variant transition-all scale-95 active:opacity-80">
+                            Explore Categories
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Categories -->
+<section class="px-8 max-w-7xl mx-auto mb-20">
+<div class="flex justify-between items-end mb-10">
+<div>
+<h2 class="text-3xl font-headline font-bold text-on-surface tracking-tight">Curated Categories</h2>
+<p class="text-outline text-sm mt-1">Explore our hand-picked selections</p>
+</div>
+<a class="text-secondary font-medium text-sm flex items-center gap-1 hover:gap-2 transition-all" href="category-home-essentials.html">
+                    View All Categories <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+<!-- Category Cards -->
+<div class="group cursor-pointer">
+<div class="aspect-square bg-surface-container-low rounded-2xl mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="assortment of high-end skincare bottles on a soft peach background with minimal props" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChlpe1B128pNoqk6omtVZ73nYM5522w8ebre3NPXDqg707U0Vnisc7SMrY8fqzDoYehnhwqedluvL9uqeqeNuJ4i1Hp_CZ2p-DBw58UgCLpq1zP9K1Cfc8XDUdh73phC9cLXHhyrezIZcY5ce6wL0yB6HW5dc7XuXe_ji_OhpSkZG7jn2umTtMTakfER_ty8TgOwszn4ChryxyjnzFfw1PtkJcoqG7FqQYiJEZAIvVZsEVEWFaVpDPIKlOC9Vb2Dp_T1tTG9LK-w"/>
+</div>
+<p class="font-semibold text-center text-sm group-hover:text-secondary transition-colors">Beauty</p>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-square bg-surface-container-low rounded-2xl mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="vintage style camera and modern lens on a dark gray structured background with sharp studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfPGiixWYKWmrpWBKrR9--ck7Gdm-Tza0eeMIy3DQXNaN0T1CrBoJ1gCGb0JHdQ0WnnuG3UkEGjrjWptlCkf-KB-CDGKZXgKxtoGgxCc3R0IVnZ30TXiwdoP-1yylAtwamE2gqZFViM_VKOy3RW4uf0Lsdd4Zim_l0haGngBnE3G46F-DdJmpAfMfboNG0GLsamEFwLbkvq2KOprGZ7wVKYQpiOXPxRluuefOgzFDLD63xSG2oB8M6tvyVzEIPFCEkScupcrPhsQ"/>
+</div>
+<p class="font-semibold text-center text-sm group-hover:text-secondary transition-colors">Electronics</p>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-square bg-surface-container-low rounded-2xl mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="minimalist beige clothing on a clean white hanger against a soft cream colored wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjmJ2iOWBHjM7UkgeGZtv0XRbmeJUAYRKtcgEC3aEtehz_yHCjVML20SNSaHjiH9_6ksUD5bIzIvZVFEeT74Yiz_AfOsGYj0nzKLJCdcm3ZhPE9yWYE4nVI0uyRjDLJCwVPKGXEKTmYy66k5vwbAFobjNPzP-ckjG_5ZRRzzOVqAbULUI0yjibR0b3yZ1MbY92o7xs-SAR8-tZiM9Q4pOWvY6VYz_KqlQwpbsiKdfVnvHRHqopXza7Z7EHcPE0sYp-2bUE69ljnQ"/>
+</div>
+<p class="font-semibold text-center text-sm group-hover:text-secondary transition-colors">Fashion</p>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-square bg-surface-container-low rounded-2xl mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="scandinavian style living room with a white sofa and oak wood coffee table and a large green plant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4VRbkYjM67vv2dD14qw2kQDyLw5u-ADZ4zT8wS5TrLibG2oTY_jsARbVtzR6t0EfraM7kyhvgmgNEqM7PWkaK0abN57Seo4WeWbM1hEKfXq1Oc7339ttjdxRgg6clzHWGtql7vpL_d_gx-S8QCWlGH-Ntd4w0qRzyo-2bI85IM-rMmCEDYQhmY9fM9vxNgHAV_HP7YypXW7qiVT3S6kqOdPeAZTH9kgi0lwX-akxCJl908oiEggMfdPqhSWPhXj6rUDJh8oZ2Ng"/>
+</div>
+<p class="font-semibold text-center text-sm group-hover:text-secondary transition-colors">Home</p>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-square bg-surface-container-low rounded-2xl mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="fresh organic vegetables and artisanal bread arranged neatly on a dark wooden surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeYVoqUF26BrZ2LCv50B2Z8-Gr1h_CMwmUN5TFZVv92AwYj4r2X_eUVmsPPWdU5GYuwLJrcBogpGAVC7HuI3yF0x1GGXrk1OaB-neIqyyICqBcsTYIenRMdr7NWTE86vhtKRCyZYEQ2wMnv3EGSPETWexAJLtSwgKiwFwLDqnqSVieOncYYhpFNi6ILu7nhMixUPr5JZgnQpOj1sGvhYSha0bf7d_vtyqwBY2THNKaJHp9Q3XafIPnHQnvX67Reie0yJhUkpVdfA"/>
+</div>
+<p class="font-semibold text-center text-sm group-hover:text-secondary transition-colors">Grocery</p>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-square bg-surface-container-low rounded-2xl mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="luxurious leather wallet and designer glasses on a textured neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcid70OdLhDeF9zkPupn1u2cf1OJkHZBGq9nQlkbnSZsm_ZFcodxcRRvWQ_XmAIoJDa4PZ_ixUakPVFZo_OEGgEc9GuzRgPaetoWtK_o_ay7uKiJMPoS9HxmqxfA7iNvEGO5yH24iCrkkOc68Hf5bqX-BloqD_JPDs4JjaG5P7j4Ql6Nb5cVRYEWkakbedRXM4vLw_6CTztd1ADa3Nt35GdTbLNkHj_UscJhTiEkholFZL9ODQrgfN5Ci8cB_TdfL2dEqD67Bf6w"/>
+</div>
+<p class="font-semibold text-center text-sm group-hover:text-secondary transition-colors">Accessories</p>
+</div>
+</div>
+</section>
+<!-- Best Sellers -->
+<section class="bg-surface-container-low py-24 mb-20" id="best-sellers">
+<div class="px-8 max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-headline font-extrabold text-on-surface tracking-tight mb-4">Best Sellers</h2>
+<p class="text-outline max-w-xl mx-auto">Discover the pieces that define the ATELIER community. Quality and style without compromise.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Product Card 1 -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-sm group" data-product-card="true">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden mb-4 bg-slate-50">
+<img alt="Studio Headphones" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="premium black studio headphones on a solid soft gray background with subtle shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCufNbixMQIdwyZMFAo-_a7acEKj6NbjcRyTznROolq59LlpYKkDPBoSmFkd5fSWiFnumhPL8Cuy4UuMpMmF3zB8eHL6YlEcZUax9sgseqljbc19HW7100tW6pkSZzy4sGaxsN91loigw3rYKwyeg4jzmgTdnOssu8MfHnDHxYiO_Rdzp--0NWNUkPHcZ3kawygJudSrDvJJsXlR9b8l-I57H1Os7Z873kDWtChwQq9yL4fStepBP_971iXH6uJzmX3iaoPiQsefw"/>
+<button class="absolute top-3 right-3 bg-white/80 backdrop-blur p-2 rounded-full text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</button>
+</div>
+<div class="space-y-1">
+<p class="text-[10px] font-bold text-secondary uppercase tracking-widest">Electronics</p>
+<h3 class="font-headline font-bold text-on-surface">Atelier Sound Pro</h3>
+<div class="flex items-center gap-2">
+<span class="text-sm font-semibold text-on-surface">$299.00</span>
+<div class="flex items-center text-yellow-500">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-outline font-medium ml-1">4.9 (124 reviews)</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-4 bg-surface-container-highest text-on-surface py-3 rounded-lg text-sm font-bold hover:bg-secondary hover:text-white transition-all">Add to Cart</button>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-sm group" data-product-card="true">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden mb-4 bg-slate-50">
+<img alt="Leather Bag" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="tan leather tote bag on a minimalist white stool against a soft linen background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjQAgbDOW3ERDOAwc2pXyGwdA1GIBX7oaX8pZl8cbNTrw_HE9KJeuzRdYQlstJhVys9WZrhm6raV8NXdFdlz6iSapUecB9zoY1t9lVgMny7eQF7OObz-xhzVutIbG9tRSu-tbFH8odC9Tu4cacgygRf0sZRDvhi6rqHmDzZ4q32-K-Qkvpy_wDYRIdELKYx3PzRZck6Sm4pB-6wlZoNlsfudc6cRy0TovjeY913KirxRdVbahhhSHdmysB1iWD2ptuAmQQPZ07Kw"/>
+<button class="absolute top-3 right-3 bg-white/80 backdrop-blur p-2 rounded-full text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</button>
+</div>
+<div class="space-y-1">
+<p class="text-[10px] font-bold text-secondary uppercase tracking-widest">Accessories</p>
+<h3 class="font-headline font-bold text-on-surface">Daily Carry Tote</h3>
+<div class="flex items-center gap-2">
+<span class="text-sm font-semibold text-on-surface">$185.00</span>
+<div class="flex items-center text-yellow-500">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-outline font-medium ml-1">4.8 (89 reviews)</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-4 bg-surface-container-highest text-on-surface py-3 rounded-lg text-sm font-bold hover:bg-secondary hover:text-white transition-all">Add to Cart</button>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-sm group" data-product-card="true">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden mb-4 bg-slate-50">
+<img alt="White Tee" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="clean crisp white cotton t-shirt neatly folded on a dark oak wooden shelf" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfG4RL8x0NyuxMq5se9BBp6oPks6cB4AWUyQ4d4EsIWBgE2pUWofODZ_PWa7brHe-OnEZKUy7m_KaPO3vlaUAhof-yBm2ond2XaXLSjpLe7az7PSiw69GWGZ_y24Iebl_op86XriJzSeymupfATuEu00JMiP0skEZ-sRLXXt66xYylEyo-c2b48BiWmtcRTS-Fc-pIRk7AhSbKULQUhHm9r94yte90CagHR_7fA6M_enEo0T1q9wSIOh_QcAxBsbTgoNH7fQpkIQ"/>
+<button class="absolute top-3 right-3 bg-white/80 backdrop-blur p-2 rounded-full text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</button>
+</div>
+<div class="space-y-1">
+<p class="text-[10px] font-bold text-secondary uppercase tracking-widest">Fashion</p>
+<h3 class="font-headline font-bold text-on-surface">Essential Tee</h3>
+<div class="flex items-center gap-2">
+<span class="text-sm font-semibold text-on-surface">$45.00</span>
+<div class="flex items-center text-yellow-500">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-outline font-medium ml-1">5.0 (210 reviews)</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-4 bg-surface-container-highest text-on-surface py-3 rounded-lg text-sm font-bold hover:bg-secondary hover:text-white transition-all">Add to Cart</button>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-sm group" data-product-card="true">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden mb-4 bg-slate-50">
+<img alt="Sunglasses" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="tortoise shell designer sunglasses resting on a glossy black surface with artistic reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBesuu-m4k85aGgnDsDKZjwhPGCEb_aRflD-kOF75gW4_PHBmNfFAGqMOizKd42vihT6d8l3HvHqBy-mhRJgTUiHs1zZBV5r95qy2IRFARXZCXEtjoiwejQ0ml9NjWOcl3RNereME9-mro1aWu_yHS38dYqKw2ucMtMoTUz3SkqFYJAzMoSoXIUH9PpDXz_6g7DE83spIameRbhrqgzgd6-7LtYrfyyY0kEghk-NPu3mI_n4l0fRM1DDbl3SO2bq2hDnOd6k7WAMg"/>
+<button class="absolute top-3 right-3 bg-white/80 backdrop-blur p-2 rounded-full text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</button>
+</div>
+<div class="space-y-1">
+<p class="text-[10px] font-bold text-secondary uppercase tracking-widest">Accessories</p>
+<h3 class="font-headline font-bold text-on-surface">Azure Frame Shades</h3>
+<div class="flex items-center gap-2">
+<span class="text-sm font-semibold text-on-surface">$120.00</span>
+<div class="flex items-center text-yellow-500">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-outline font-medium ml-1">4.7 (56 reviews)</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-4 bg-surface-container-highest text-on-surface py-3 rounded-lg text-sm font-bold hover:bg-secondary hover:text-white transition-all">Add to Cart</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Promotional Banner -->
+<section class="px-8 max-w-7xl mx-auto mb-20">
+<div class="relative rounded-[2rem] overflow-hidden p-12 md:p-20 flex flex-col items-center text-center bg-inverse-surface">
+<div class="absolute inset-0 opacity-20">
+<img class="w-full h-full object-cover" data-alt="blurred motion of people shopping in a high-end department store with modern architectural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbc3CDl_UNCdfrO3arLBKlS77-rTKUQ_i9OV3qudMjRQH_-uv_5nNd4trm5jz5-KGRLhl2JFQAegqsRUmQBuTWswGHuF4wdI_Mj4CFwMtry-Uqm_EcoLsrwmAtgIyHm66KFcIOcoH16mKPhHzCt8Z5LRtNJZEwptgglOA1Z8SMsFazv8EkJuSiZPzkr-RNEkcuVnmmWu416iXaHMiOSSbH4j5UdD0ShDup5rmsbLIE_XB8MP7MU5K_JP7tci5zrnNg9TLybBJ4OA"/>
+</div>
+<div class="relative z-10 max-w-3xl">
+<h2 class="text-4xl md:text-5xl font-headline font-bold text-white mb-6">Seasonal Refresh Sale</h2>
+<p class="text-slate-300 text-lg mb-10">Up to 40% off on all home and lifestyle curated collections. Refresh your space with ATELIER.</p>
+<button class="bg-white text-on-background px-10 py-4 rounded-xl font-bold hover:bg-blue-50 transition-all scale-95 active:opacity-80">
+                        Shop the Sale
+                    </button>
+</div>
+</div>
+</section>
+<!-- Why Shop With Us -->
+<section class="px-8 max-w-7xl mx-auto mb-20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 border-y border-outline-variant/10 py-16">
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-secondary/5 flex items-center justify-center text-secondary mb-6">
+<span class="material-symbols-outlined text-3xl">local_shipping</span>
+</div>
+<h3 class="font-headline font-bold text-lg mb-2">Fast &amp; Free Delivery</h3>
+<p class="text-outline text-sm leading-relaxed">Complimentary shipping on orders over $50, delivered within 3 business days.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-secondary/5 flex items-center justify-center text-secondary mb-6">
+<span class="material-symbols-outlined text-3xl">verified_user</span>
+</div>
+<h3 class="font-headline font-bold text-lg mb-2">Secure Payments</h3>
+<p class="text-outline text-sm leading-relaxed">We protect your data with bank-grade encryption and secure checkout providers.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-secondary/5 flex items-center justify-center text-secondary mb-6">
+<span class="material-symbols-outlined text-3xl">assignment_return</span>
+</div>
+<h3 class="font-headline font-bold text-lg mb-2">Easy Returns</h3>
+<p class="text-outline text-sm leading-relaxed">Not in love? Return any product within 30 days for a full, no-questions refund.</p>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="px-8 max-w-7xl mx-auto mb-20 overflow-hidden">
+<h2 class="text-3xl font-headline font-bold text-center mb-16">The ATELIER Experience</h2>
+<div class="flex gap-8 overflow-x-auto no-scrollbar pb-8">
+<!-- Testimonial 1 -->
+<div class="min-w-[350px] bg-white p-8 rounded-2xl shadow-sm border border-outline-variant/5">
+<div class="flex gap-1 text-yellow-500 mb-6">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic mb-8 leading-relaxed">"The quality of the curation is unmatched. Every piece I've bought feels intentional and high-quality. Truly a modern shopping destination."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-slate-200">
+<img class="w-full h-full rounded-full object-cover" data-alt="professional portrait of a young woman with a warm smile against a soft neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAm-yLMH4qFumcXF1EfdxU8VS9AfKIZDJI_ZcaMfg5Gf2AnNJUerJRr61WW-Wug3vt5_ecGOpMaxJjsdlCG3kaeVoodS5qXy_xP49U1b566Cc1hhAzBFJny2EFgFz0UhiF69N5tihlg2JLZfMBtQ7h_vrwMO3wBouB2mjk4sVi4lrqlzj1Z_gy4jr2QoxCm9kmtYnQG-gOZFXJdk48cqc7uHmHcFfeAdqsp59rr8zHzXyiw3vR-lGl8qZRzubToQVXWWAnqpXDP9w"/>
+</div>
+<div>
+<p class="font-bold text-sm">Elena Rodriguez</p>
+<p class="text-outline text-[10px] uppercase font-bold tracking-widest">Interior Designer</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="min-w-[350px] bg-white p-8 rounded-2xl shadow-sm border border-outline-variant/5">
+<div class="flex gap-1 text-yellow-500 mb-6">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic mb-8 leading-relaxed">"The delivery was incredibly fast and the packaging was completely sustainable. Attention to detail is clearly their priority."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-slate-200">
+<img class="w-full h-full rounded-full object-cover" data-alt="headshot of a man with short hair and modern glasses in a professional studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDa3OebjXcriUw_hl6f1_3zSNkIziStsYbhgOXRRiMBrUH1ZPsgbXiXAED9XicF-ksdGAnElpvX7N1ZIV9lbmxBIVXGw2zhrZsUWJvgCufrakqGOkLqYoEvzZp7W7eRP4lrbDrHkzxIiJQRuyMGTeeRO54k0jzn_Pn0BpfXAw8rKhqPJpS6mvP_75o62iMbFYQG-9kp66Cv_03Jw6Iu3-Yj2K-wwmR80u1R-ZP1wwVlT4zF4c7eQJ6GH-y48XylWRNXvkb_vfG86Q"/>
+</div>
+<div>
+<p class="font-bold text-sm">James Chen</p>
+<p class="text-outline text-[10px] uppercase font-bold tracking-widest">Creative Director</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="min-w-[350px] bg-white p-8 rounded-2xl shadow-sm border border-outline-variant/5">
+<div class="flex gap-1 text-yellow-500 mb-6">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic mb-8 leading-relaxed">"Customer support helped me within minutes when I needed to change an address. Best online shopping experience I've had."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-slate-200">
+<img class="w-full h-full rounded-full object-cover" data-alt="candid portrait of a young woman with curly hair looking thoughtfully at the camera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnymh7LQQcp3ISJNCIFIrLdsnm7rSVaWNQUY8oaqcZIPMcE8lAYKMvq5R_MRu79T1IZGKKtWbjgWGPoBryr0q2hbJsDu77WHPHymAM5EQfqykK3StrIcL0Bjywpy9r2o506WjbGjrqeLFInR6zs_w2ahJ--weN26v0hTk0olE2ZfpjOGotUFJXyflOYbnm_-ZcsuNnLsZ2Yutv47qzeLJNVxMc_23UmnTq-aFxx2Rb9b3_kdb98NfUcpG9cr5-lyLAxyYEJ9ojQA"/>
+</div>
+<div>
+<p class="font-bold text-sm">Sarah Miller</p>
+<p class="text-outline text-[10px] uppercase font-bold tracking-widest">Fashion Blogger</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter -->
+<section class="px-8 max-w-7xl mx-auto mb-20" id="newsletter">
+<div class="bg-surface-container-low rounded-[2rem] p-12 md:p-16 flex flex-col md:flex-row items-center justify-between gap-12">
+<div class="max-w-md text-center md:text-left">
+<h2 class="text-3xl font-headline font-bold mb-4 tracking-tight">Stay Inspired</h2>
+<p class="text-outline">Join our newsletter to receive curated product updates, exclusive early access, and seasonal inspiration.</p>
+</div>
+<form class="flex w-full max-w-md bg-white p-1.5 rounded-2xl shadow-sm focus-within:ring-2 ring-secondary/20 transition-all">
+<input class="flex-1 bg-transparent border-none focus:ring-0 px-4 text-sm font-medium" placeholder="Enter your email" type="email"/>
+<button class="bg-secondary text-white px-8 py-3 rounded-xl font-bold hover:bg-secondary-container transition-all text-sm" type="submit">Subscribe</button>
+</form>
+</div>
+</section>
+</main>
+<footer class="site-footer mt-20 bg-slate-950 text-slate-300">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+<div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+<div>
+<p class="text-xs uppercase tracking-[0.35em] text-slate-500 font-semibold mb-3">Demo Store</p>
+<h3 class="text-2xl font-extrabold tracking-tight text-white">ATELIER</h3>
+<p class="mt-4 text-sm leading-7 text-slate-400 max-w-xs">A stitched demo storefront with unified navigation, footer, responsive layout, and connected page flow.</p>
+</div>
+<div>
+<h4 class="text-sm font-bold uppercase tracking-[0.25em] text-white mb-4">Shop</h4>
+<div class="grid gap-3 text-sm">
+<a class="footer-link" href="shop.html">All Products</a>
+<a class="footer-link" href="category-home-essentials.html">Home Essentials</a>
+<a class="footer-link" href="deals.html">Deals &amp; Offers</a>
+<a class="footer-link" href="product-midnight-chronograph.html">Featured Product</a>
+</div>
+</div>
+<div>
+<h4 class="text-sm font-bold uppercase tracking-[0.25em] text-white mb-4">Support</h4>
+<div class="grid gap-3 text-sm">
+<a class="footer-link" href="contact.html">Contact Support</a>
+<a class="footer-link" href="cart.html">Shopping Cart</a>
+<a class="footer-link" href="checkout.html">Checkout</a>
+<a class="footer-link" href="order-success.html">Order Tracking</a>
+</div>
+</div>
+<div>
+<h4 class="text-sm font-bold uppercase tracking-[0.25em] text-white mb-4">About</h4>
+<div class="grid gap-3 text-sm">
+<a class="footer-link" href="about.html">Our Story</a>
+<a class="footer-link" href="index.html#newsletter">Newsletter</a>
+<a class="footer-link" href="index.html#best-sellers">Best Sellers</a>
+</div>
+</div>
+</div>
+<div class="mt-10 pt-6 border-t border-slate-800 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-500">
+<p>© 2026 ATELIER Demo. Built for front-end showcase purposes.</p>
+<p>Responsive across desktop, tablet, and mobile.</p>
+</div>
+</div>
+</footer>
+</div></body></html>

@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ATELIER | Midnight Edition Chronograph</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#891e00",
+                        "secondary-fixed-dim": "#bfc6dc",
+                        "on-tertiary-container": "#ffddd5",
+                        "outline": "#737688",
+                        "tertiary-fixed-dim": "#ffb4a1",
+                        "on-tertiary": "#ffffff",
+                        "primary": "#003ec7",
+                        "background": "#f8f9fa",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#dbe2f9",
+                        "inverse-on-surface": "#f0f1f2",
+                        "inverse-surface": "#2e3132",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#5c6477",
+                        "on-primary-fixed": "#001452",
+                        "surface-dim": "#d9dadb",
+                        "tertiary": "#952200",
+                        "error-container": "#ffdad6",
+                        "on-background": "#191c1d",
+                        "surface-container": "#edeeef",
+                        "on-primary-fixed-variant": "#0038b6",
+                        "on-surface": "#191c1d",
+                        "tertiary-container": "#bf3003",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-bright": "#f8f9fa",
+                        "secondary-fixed": "#dbe2f9",
+                        "outline-variant": "#c3c5d9",
+                        "on-primary-container": "#dfe3ff",
+                        "surface-container-high": "#e7e8e9",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#004ced",
+                        "primary-container": "#0052ff",
+                        "inverse-primary": "#b7c4ff",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#f3f4f5",
+                        "on-secondary-fixed": "#141b2c",
+                        "surface-variant": "#e1e3e4",
+                        "on-surface-variant": "#434656",
+                        "primary-fixed-dim": "#b7c4ff",
+                        "on-secondary-fixed-variant": "#3f4759",
+                        "surface": "#f8f9fa",
+                        "on-tertiary-fixed": "#3c0800",
+                        "secondary": "#565e71",
+                        "primary-fixed": "#dde1ff",
+                        "tertiary-fixed": "#ffdbd2"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(135deg, #003ec7 0%, #0052ff 100%);
+        }
+        .cloud-shadow {
+            box-shadow: 0px 24px 48px rgba(25, 28, 29, 0.06);
+        }
+    </style>
+<link href="assets/site.css" rel="stylesheet"/><script defer="" src="assets/app.js"></script></head>
+<body class="bg-surface font-body text-on-surface antialiased site-body"><div class="site-shell" data-page="product_details_midnight_chronograph">
+<header class="site-header fixed top-0 inset-x-0 z-[100] bg-white/90 backdrop-blur-xl border-b border-slate-200/80 shadow-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="h-20 flex items-center justify-between gap-4">
+<a aria-label="Atelier home" class="flex items-center gap-3 shrink-0" href="index.html">
+<span class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-900 text-white text-sm font-extrabold tracking-[0.25em]">A</span>
+<div>
+<p class="text-[11px] uppercase tracking-[0.35em] text-slate-500 font-semibold">Demo Store</p>
+<p class="text-xl font-extrabold tracking-tight text-slate-900">ATELIER</p>
+</div>
+</a>
+<nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+<a class="nav-link" href="index.html">Home</a>
+<a class="nav-link" href="shop.html">Shop</a>
+<a class="nav-link" href="category-home-essentials.html">Home Essentials</a>
+<a class="nav-link" href="deals.html">Deals</a>
+<a class="nav-link" href="about.html">About</a>
+<a class="nav-link" href="contact.html">Contact</a>
+</nav>
+<div class="hidden sm:flex items-center gap-3">
+<a class="rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition" href="shop.html">Browse</a>
+<a class="relative rounded-full bg-slate-900 text-white px-4 py-2 text-sm font-semibold hover:bg-slate-800 transition" href="cart.html">Cart <span class="ml-1 inline-flex min-w-5 h-5 items-center justify-center rounded-full bg-white text-slate-900 text-xs px-1" data-cart-count="">0</span></a>
+</div>
+<button aria-controls="mobile-menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center rounded-2xl border border-slate-200 p-3 text-slate-700" data-menu-toggle="" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<div class="mobile-menu lg:hidden border-t border-slate-200 bg-white hidden" id="mobile-menu">
+<nav class="max-w-7xl mx-auto px-4 sm:px-6 py-4 grid gap-2 text-sm font-semibold text-slate-700">
+<a class="mobile-nav-link" href="index.html">Home</a>
+<a class="mobile-nav-link" href="shop.html">Shop</a>
+<a class="mobile-nav-link" href="category-home-essentials.html">Home Essentials</a>
+<a class="mobile-nav-link" href="deals.html">Deals</a>
+<a class="mobile-nav-link" href="about.html">About</a>
+<a class="mobile-nav-link" href="contact.html">Contact</a>
+<a class="mobile-nav-link" href="cart.html">Cart</a>
+<a class="mobile-nav-link" href="checkout.html">Checkout</a>
+</nav>
+</div>
+</header>
+<main class="pt-24 pb-20">
+<!-- Breadcrumb -->
+<div class="max-w-screen-2xl mx-auto px-8 mb-12">
+<nav class="flex items-center gap-3 text-xs font-medium tracking-wide uppercase text-on-surface-variant/60">
+<a class="hover:text-primary transition-colors" href="index.html">Home</a>
+<span class="material-symbols-outlined text-[10px]" data-icon="chevron_right">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="shop.html">Accessories</a>
+<span class="material-symbols-outlined text-[10px]" data-icon="chevron_right">chevron_right</span>
+<span class="text-on-surface">Watches</span>
+</nav>
+</div>
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Product Gallery -->
+<div class="lg:col-span-7 space-y-6">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden aspect-[4/5] cloud-shadow">
+<img alt="Midnight Edition Chronograph" class="w-full h-full object-cover" data-alt="Close-up of a luxury black chronograph watch with sapphire crystal, professional studio lighting on a dark grey stone background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF9Us3d9VvINN9OaiPleKfakW3qhw6HOnUYROVawyXQawGOspSL5mqit9d4bFKJssasUq1Hi-iH2mm3XVd_4aDlURzWC_BzI20j6dyfR_ipixTp0m57rR9LqyidPRIpN9Ev97OxsG6j5WhoyT1QGsC6ECqRTfk3KWeo8AWPHLyKym6E2Xjc2y9ogR3s78uKqJW4-A9lHhvqAAJf2WyrMwGFKHQah-qRkyWz6bY1C7vYGBEllItFwWHA1sVTstH0NCPAGzXc91Tpg"/>
+</div>
+<div class="grid grid-cols-4 gap-4">
+<div class="aspect-square bg-white rounded-lg overflow-hidden border-2 border-primary">
+<img alt="Watch detail 1" class="w-full h-full object-cover" data-alt="Detail shot of the watch dial with intricate complications and silver hands under soft diffused light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgDQZiO7491kSgk416ZwJ-DCUOnGccDH1dWpOaxSEZcB3Pw3Nrv8iJvm8Zqtho_XR7moRGxYrpkJoOi0WXN2ShoUrVU12Zw9BNksvasyqsfaBJerkAWnG6yJvmMHa9zWxHRYagm7entsZmP63QByhZI7ehTAFTK4P1hZfzmzfkOzIb6N1wffN2amLFFpWizb4EJExOABwIlp5DEUnCikfXptjqgaYWJ8oRHsvmayycf8Zdm79p2kRUL5S8fCubsmy-FzB6Ja7B5g"/>
+</div>
+<div class="aspect-square bg-white rounded-lg overflow-hidden">
+<img alt="Watch detail 2" class="w-full h-full object-cover" data-alt="Side profile of the watch crown and pushers, highlighting the brushed metal finish and sapphire crystal edge" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfAgxQTLubzi4HixVC5yaJtpvTPevlt8a3Vc7NxOTyVG3dGJPjvh1NeZ7vkF3ud2jbvV_1z6l3hVS0iNnSH7_C5FBmrS2ruLISqg_defo9bOC2aZ5uu3HQgOfSlUuih_qf7FAVSokSr4BDvN02CBznXA8eR7NCGbGR8o5IDNtVdQCney-GSkaVBNg3Mh0u4WJmgSoqEJjh5tkmEUcgIkmrBCqn2v-oW7x3MPs7KAjykkwvtkMTwHGR5VKzc44QYGUp9duV68Eb1Q"/>
+</div>
+<div class="aspect-square bg-white rounded-lg overflow-hidden">
+<img alt="Watch detail 3" class="w-full h-full object-cover" data-alt="Close up of the leather strap stitching and the stainless steel buckle with engraved logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt9U7GUOVdW48ZlJRJxXqemMUCP3IcTg5VSPij5k1Q4yduvJrMmW_uJlGOOcrixgesttEWqW1js0T4R_GyhToKTEduHSpj4azH8HCxLA5GADcUDEDYSLCDEBhd-jsUJVQ4Q410JV6Cl4oB3jbAZSG7DwElNIX3T9oCP6gyxJw5U0SI7NUtz4w3bB343WRdaphTAuM3A7kIB0ksyci49xNYziGactw4oboBdjrCkYKp1Jc1RYHKGIDJj8tT-4gkPhywTx4JL8vDiw"/>
+</div>
+<div class="aspect-square bg-white rounded-lg overflow-hidden">
+<img alt="Watch detail 4" class="w-full h-full object-cover" data-alt="The watch being worn on a wrist with a tailored suit sleeve in a high-end lifestyle setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApdblKFTRT_cvf2ZE-uH0Mb2TOEefPvT5EDs0ZPOVp9X4utWl2Ns7PCUP14lBNMRBfH8QR3Wi53GMjona3TDg2-VFFYaffI3cMtDnc3KehbhA8XpjHwt9VIA1xfixij5Tq1eaVn_U458fROnJqWkJzRYUlfTs01xoQ7qoxKSK68NCawXZPw5Rf-U3eiLewDE_iGc-aaizzKdwk5PVaNfk9k5PHyBkUmP0N27K7cxIDrr3nliynHMtH15v0L82Yba7Eb5WEx_Rrog"/>
+</div>
+</div>
+</div>
+<!-- Product Info -->
+<div class="lg:col-span-5 flex flex-col">
+<header class="mb-8">
+<h1 class="text-4xl font-extrabold font-headline tracking-tighter text-on-surface mb-2">Midnight Edition Chronograph</h1>
+<div class="flex items-center gap-4 mb-6">
+<div class="flex items-center text-amber-500">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star_half" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="text-sm font-medium text-on-surface-variant">4.8/5 (120 reviews)</span>
+</div>
+<div class="text-3xl font-bold font-headline text-primary">$249</div>
+</header>
+<p class="text-on-surface-variant leading-relaxed mb-10 text-lg">
+                        Precision-engineered with a Swiss movement and a scratch-resistant sapphire crystal glass. Designed for the modern professional who values timeless aesthetics and technical mastery.
+                    </p>
+<!-- Variants -->
+<div class="mb-10">
+<span class="block text-xs font-bold uppercase tracking-widest text-on-surface mb-4">Color</span>
+<div class="flex gap-4">
+<button class="w-10 h-10 rounded-full bg-zinc-900 ring-2 ring-primary ring-offset-4"></button>
+<button class="w-10 h-10 rounded-full bg-zinc-300 ring-1 ring-outline/20 ring-offset-2"></button>
+<button class="w-10 h-10 rounded-full bg-[#E0B0FF] ring-1 ring-outline/20 ring-offset-2"></button>
+</div>
+</div>
+<!-- Quantity & CTA -->
+<div class="flex flex-col gap-4 mb-12">
+<div class="flex gap-4 h-14" data-product-card="true">
+<div class="flex items-center bg-surface-container-high rounded-lg px-2 border border-outline/5">
+<button class="w-10 h-10 flex items-center justify-center hover:bg-surface-container-lowest rounded transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="remove">remove</span>
+</button>
+<span class="w-12 text-center font-bold">1</span>
+<button class="w-10 h-10 flex items-center justify-center hover:bg-surface-container-lowest rounded transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="add">add</span>
+</button>
+</div>
+<button class="flex-1 kinetic-gradient text-white font-bold rounded-lg px-8 cloud-shadow hover:-translate-y-0.5 transition-transform">
+                                Add to Cart
+                            </button>
+<button class="w-14 h-14 flex items-center justify-center rounded-lg border border-outline-variant hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<button class="w-full h-14 bg-on-surface text-surface font-bold rounded-lg hover:opacity-90 transition-opacity">
+                            Buy Now
+                        </button>
+</div>
+<!-- Highlights -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 p-6 bg-surface-container rounded-xl">
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="verified">verified</span>
+<span class="text-xs font-bold text-on-surface">2-Year Warranty</span>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="local_shipping">local_shipping</span>
+<span class="text-xs font-bold text-on-surface">Free Shipping</span>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="history">history</span>
+<span class="text-xs font-bold text-on-surface">30-Day Returns</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Details Tabs/Accordion -->
+<div class="mt-24 max-w-4xl">
+<div class="flex gap-12 border-b border-surface-container-high mb-8">
+<button class="pb-4 text-sm font-bold border-b-2 border-primary text-on-surface">Description</button>
+<button class="pb-4 text-sm font-medium text-on-surface-variant hover:text-on-surface transition-colors">Specs</button>
+<button class="pb-4 text-sm font-medium text-on-surface-variant hover:text-on-surface transition-colors">Delivery</button>
+</div>
+<div class="prose prose-zinc lg:prose-lg text-on-surface-variant leading-relaxed max-w-none">
+<p>The Midnight Edition Chronograph represents the pinnacle of our Atelier collection. Each component is meticulously assembled by hand, ensuring that every second is accounted for with absolute precision. The 42mm case is forged from surgical-grade stainless steel, offering a weight that feels substantial yet comfortable for all-day wear.</p>
+<ul class="mt-6 space-y-4 list-none p-0">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1" data-icon="check_circle">check_circle</span>
+<span>Swiss quartz movement for unrivaled accuracy.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1" data-icon="check_circle">check_circle</span>
+<span>Triple-coated anti-reflective sapphire crystal.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1" data-icon="check_circle">check_circle</span>
+<span>Water-resistant up to 100 meters (10 ATM).</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Reviews Preview -->
+<section class="mt-32 pt-20 border-t border-surface-container">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 gap-6">
+<div>
+<h2 class="text-3xl font-extrabold font-headline tracking-tight mb-2">Customer Reviews</h2>
+<div class="flex items-center gap-3">
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined text-xl" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" data-icon="star_half" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="font-bold">4.8 out of 5</span>
+</div>
+</div>
+<button class="px-8 py-3 bg-surface-container-highest font-bold rounded-lg hover:bg-surface-container transition-colors">Write a Review</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Sample Review 1 -->
+<div class="p-8 bg-surface-container-lowest rounded-xl cloud-shadow">
+<div class="flex justify-between mb-4">
+<span class="font-bold">Julian R.</span>
+<span class="text-xs text-on-surface-variant">2 days ago</span>
+</div>
+<div class="flex text-amber-500 mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant italic">"Exceeded all expectations. The finish is absolutely flawless and it keeps perfect time."</p>
+</div>
+<!-- Sample Review 2 -->
+<div class="p-8 bg-surface-container-lowest rounded-xl cloud-shadow">
+<div class="flex justify-between mb-4">
+<span class="font-bold">Sarah M.</span>
+<span class="text-xs text-on-surface-variant">1 week ago</span>
+</div>
+<div class="flex text-amber-500 mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 0;">star</span>
+</div>
+<p class="text-on-surface-variant italic">"Great gift for my husband. The packaging was just as premium as the watch itself."</p>
+</div>
+<!-- Sample Review 3 -->
+<div class="p-8 bg-surface-container-lowest rounded-xl cloud-shadow">
+<div class="flex justify-between mb-4">
+<span class="font-bold">Marcus T.</span>
+<span class="text-xs text-on-surface-variant">2 weeks ago</span>
+</div>
+<div class="flex text-amber-500 mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant italic">"The weight of this piece is perfect. It feels like a watch twice its price point."</p>
+</div>
+</div>
+</section>
+<!-- You May Also Like -->
+<section class="mt-32">
+<h2 class="text-3xl font-extrabold font-headline tracking-tight mb-12">You May Also Like</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Related 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-white rounded-xl overflow-hidden mb-6 relative">
+<img alt="Lunar Classic" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Minimalist silver watch with white face and brown leather strap on white pedestal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJHrxeofgPjoorfZcCS0oV-eXbNXpvV0vVU9wOvlV5TJ3g2LdPfLmLncFSWVOuANHLV1HJu4fxrrTOc58v4zunw3qq45iIayDYEDXYZxUVXaL_cxyyJ1SgCXn-w7SMzxq3etLr2EdwTCG5EjWo5ezYFZ4ZwSCEXpOXZS_W2QF0GLYyX08JavkKF1ZyD60D94HC_XhB_dfDo9TxM8IV0g6MbwsyZ_OgT786XNTP9o_53GfisCe8Yi2oa2Z8TeS-HzFnsNul2GEQrQ"/>
+</div>
+<h3 class="font-bold text-on-surface mb-1">Lunar Classic</h3>
+<p class="text-primary font-bold">$189</p>
+</div>
+<!-- Related 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-white rounded-xl overflow-hidden mb-6 relative">
+<img alt="Titanium Diver" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Rugged titanium diving watch with blue dial and textured rubber strap, professional aquatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzUTKhdAiW89NCRlpBqhpzjBI69vAXcZJm8uMlzeqCku8DMvAflOf5cuwK07rhHt5H-TDzSaSoB8grNzbzlg3qretm91k301xBjfosMfqz5LucDeqcdi3EgVIfS_9B9cFNn65IO1nKsPL4jec3DUOZlY9T1bsVGnjYL_k4FwgZp8jrZ7I4NKpRy1ZYGOJoCsVK6hbD64x9tKiHLKGILm9u6dWnxtmj4fSbSeJlhOutH0xj_Lq-ZcGaHFLZDR2hLhY_B0jiLqiTFA"/>
+</div>
+<h3 class="font-bold text-on-surface mb-1">Titanium Diver</h3>
+<p class="text-primary font-bold">$320</p>
+</div>
+<!-- Related 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-white rounded-xl overflow-hidden mb-6 relative">
+<img alt="Rosewood Edition" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Sophisticated rose gold watch with wooden dial accents and black metal link bracelet" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDor4WeRGPpuLLhl-_10xYjlOu8KEcl-Ri8TTDUSs2K-bkfwKktQ72aGMrl22lGzIe-j-JedeQYbue9SgQiX6ejU9Vwpo0OUtg8FF-pxbg3v-RSWXcqSxAaNJBM5TjEwQgWULXSp5fsYGf3-2tYzAZV6PwEeuxujk5f7sGH-gr3YXUwigjX-jf-o2VbUzrPC65tUSCIraRYwfLVJWufTrNXeVfgWWA6Zf1CA_K9yhdWkgO0fWecV_oj9SlbkyhQMlmt2HNr5f8FIw"/>
+</div>
+<h3 class="font-bold text-on-surface mb-1">Rosewood Edition</h3>
+<p class="text-primary font-bold">$265</p>
+</div>
+<!-- Related 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-white rounded-xl overflow-hidden mb-6 relative">
+<img alt="Aviator Gilt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Gold aviator style watch with sunburst dial and classic pilot complication markers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8VZop7bL-TgZXbyuC9iHhNommfReKutiwM2Hlt9T9q4NhNdMwP5feZj1Wzsh3_C7HKP-qcUkaP-8MvmQWfctNDdxx32NpjrlnFoR2No1kRb_U_hg6nmVBhxpk9-_4RBpDMQTHYf7YkP6WXzcH3HvRgFmfy7KIgjmj31JActqdwNxSXTpAXscwqgt63x8U-Rdm58HcWzJRVvxEBqS_yZq_BVOCZWseCnK3pJbfgd3XlT3eTasioHXxQybVfxCzn6ZLz46sMyHxJg"/>
+</div>
+<h3 class="font-bold text-on-surface mb-1">Aviator Gilt</h3>
+<p class="text-primary font-bold">$299</p>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="site-footer mt-20 bg-slate-950 text-slate-300">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+<div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+<div>
+<p class="text-xs uppercase tracking-[0.35em] text-slate-500 font-semibold mb-3">Demo Store</p>
+<h3 class="text-2xl font-extrabold tracking-tight text-white">ATELIER</h3>
+<p class="mt-4 text-sm leading-7 text-slate-400 max-w-xs">A stitched demo storefront with unified navigation, footer, responsive layout, and connected page flow.</p>
+</div>
+<div>
+<h4 class="text-sm font-bold uppercase tracking-[0.25em] text-white mb-4">Shop</h4>
+<div class="grid gap-3 text-sm">
+<a class="footer-link" href="shop.html">All Products</a>
+<a class="footer-link" href="category-home-essentials.html">Home Essentials</a>
+<a class="footer-link" href="deals.html">Deals &amp; Offers</a>
+<a class="footer-link" href="product-midnight-chronograph.html">Featured Product</a>
+</div>
+</div>
+<div>
+<h4 class="text-sm font-bold uppercase tracking-[0.25em] text-white mb-4">Support</h4>
+<div class="grid gap-3 text-sm">
+<a class="footer-link" href="contact.html">Contact Support</a>
+<a class="footer-link" href="cart.html">Shopping Cart</a>
+<a class="footer-link" href="checkout.html">Checkout</a>
+<a class="footer-link" href="order-success.html">Order Tracking</a>
+</div>
+</div>
+<div>
+<h4 class="text-sm font-bold uppercase tracking-[0.25em] text-white mb-4">About</h4>
+<div class="grid gap-3 text-sm">
+<a class="footer-link" href="about.html">Our Story</a>
+<a class="footer-link" href="index.html#newsletter">Newsletter</a>
+<a class="footer-link" href="index.html#best-sellers">Best Sellers</a>
+</div>
+</div>
+</div>
+<div class="mt-10 pt-6 border-t border-slate-800 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-500">
+<p>© 2026 ATELIER Demo. Built for front-end showcase purposes.</p>
+<p>Responsive across desktop, tablet, and mobile.</p>
+</div>
+</div>
+</footer>
+</div></body></html>
